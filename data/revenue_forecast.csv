@@ -1,0 +1,4 @@
+Scenario,Leads,Conversion Rate,New Customers,ASP / Seat / Month (INR),Monthly Revenue (INR),90-Day Revenue (INR),Marketing Spend (INR),CAC (INR),Launch ROI
+Worst,2400,0.035,,1499,,,1350000,,
+Base,3240,0.055,,1499,,,1350000,,
+Best,4200,0.075,,1499,,,1650000,,

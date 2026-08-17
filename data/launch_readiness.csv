@@ -1,0 +1,8 @@
+Area,Weight,Score (0–100),Weighted Score,Evidence / Note,Owner,Status
+Product Readiness,0.2,92,,"Core AI workflows, integrations and onboarding complete",Product,Ready
+Engineering Readiness,0.18,89,,"Release checklist, monitoring and rollback documented",Engineering,Ready
+Sales Readiness,0.15,78,,Demo script and objection handling drafted; enablement still in progress,Sales,In Progress
+Marketing Readiness,0.15,86,,"Landing page, creative and campaign briefs ready",Marketing,Ready
+Customer Support,0.1,82,,Knowledge base and escalation paths prepared,CX,Ready
+Legal / Compliance,0.1,74,,Privacy and enterprise security review underway,Legal,In Progress
+Operations,0.12,84,,"Billing, CRM routing and handoffs tested",Operations,Ready

@@ -1,0 +1,9 @@
+Stage,Objective,Customer Action,Business Action,Primary KPI,Base Volume,Conversion to Next Stage
+Awareness,Create qualified reach,See / hear about FlowPilot,Reach ICP with targeted content,Reach,300000,0.06
+Interest,Create intent,Visit landing page / content,Explain differentiated value,Visit rate,18000,0.18
+Lead,Capture demand,Sign up / request guide,Collect qualification signals,Lead rate,3240,0.28
+Qualified Lead,Prioritize good-fit accounts,Fit ICP + problem,Score and route leads,MQL→SQL,907,0.34
+Demo/Trial,Prove value,Book demo / start trial,Personalize proof + onboarding,Trial rate,308,0.42
+Conversion,Create paid customers,Start paid plan,Close / upgrade,Win rate,129,1.0
+Activation,Deliver first value,Completes core workflow,Guide time-to-value,Activation rate,129,0.6
+Retention,Sustain usage,Returns and expands,Lifecycle + product improvements,90d retention,77,0.72

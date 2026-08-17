@@ -1,0 +1,5 @@
+Metric,Definition,Assumption / Formula,Value,Use in Decision
+TAM,All potential customers who could use the category,"60,000 target companies × ₹120,000 annual spend equivalent",7200000000,Long-term category ceiling
+SAM,"Portion FlowPilot can serve with current product, geo and ICP","15,000 digital teams × ₹120,000 annual spend equivalent",1800000000,Near-term serviceable market
+SOM,Realistic 3-year obtainable share,SAM × 5%,90000000,Initial strategic revenue pool
+90-day launch goal,Paid seats,"1,500 seats × ₹1,499 × 3 months",6745500,Launch target

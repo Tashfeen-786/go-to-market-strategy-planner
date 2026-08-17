@@ -1,0 +1,11 @@
+Window,Workstream,Key Activities,Deliverable,Owner,Success Metric
+Low market demand,3,5,,Market,Validate ICP through 20 interviews + landing-page test,PM,Lead-to-trial < 3%
+Wrong pricing,3,4,,Commercial,Run price-page A/B and value messaging test,PM,Paid conversion < 4%
+Weak positioning,2,5,,Messaging,Test 3 positioning statements by segment,PMM,CTR / demo rate below benchmark
+Product bugs,2,5,,Product,"Release gates, QA checklist, rollback plan",Engineering,P0/P1 defect detected
+Competitor response,4,3,,Competition,Differentiate on AI workflow automation and time-to-value,Strategy,Competitor undercuts launch offer
+Low conversion,3,4,,Funnel,"Improve proof, social proof, onboarding CTA",Growth,Trial-to-paid < 10%
+High CAC,4,4,,Acquisition,Reallocate to partnership/search/email channels,Growth,"CAC > ₹1,800"
+Poor onboarding,3,5,,Adoption,Activation checklist + in-app guidance,Product,Activation < 60%
+Low retention,3,5,,Retention,Lifecycle journeys + product feedback loop,Product,90d retention < 65%
+Sales readiness gaps,3,3,,Sales,"Enablement, demo library, objection bank",Sales,SQL→win < 18%

@@ -1,0 +1,10 @@
+Customer Segment,Marketing Channel,Primary Message,Budget (INR),Expected Reach,Expected Leads,Expected Conversions,CPL (INR),CAC (INR),Channel Role
+SMB,Google Ads,Launch workflows in days without adding another admin layer,220000,300000,180,20,1222.22,11000.0,Acquisition
+Mid-Market,LinkedIn,Turn meetings and plans into accountable execution,260000,230000,130,17,2000.0,15294.12,Demand Gen
+Mid-Market,Webinars,See how AI turns planning into measurable execution,180000,40000,190,28,947.37,6428.57,Education
+Enterprise,Direct Sales,Portfolio governance with AI-assisted visibility,350000,900,35,7,10000.0,50000.0,Account-Based
+Agency/Services,Partnerships,Standardize client delivery and reduce status chasing,150000,85000,120,20,1250.0,7500.0,Partner-Led
+Startup,Community,High-leverage AI workflows for lean operating teams,85000,70000,110,14,772.73,6071.43,Community
+All,Email,Activate free users and recover high-intent trials,65000,120000,260,34,250.0,1911.76,Lifecycle
+All,SEO/Content,Practical AI work management playbooks,100000,180000,190,19,526.32,5263.16,Compounding
+All,Meta Ads,"Simple, visual workflows for modern teams",110000,260000,95,8,1157.89,13750.0,Awareness

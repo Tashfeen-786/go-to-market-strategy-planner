@@ -1,0 +1,39 @@
+Create a realistic premium enterprise SaaS dashboard titled “Go-To-Market Strategy Planner for New Product Launch”.
+
+Dashboard objective: show a Product Manager’s complete GTM decision journey from MARKET → CUSTOMER → POSITIONING → CHANNEL → ACQUISITION → CONVERSION → REVENUE → LAUNCH → GROWTH.
+
+Product context: fictional AI work-management SaaS called “FlowPilot AI”, launch price ₹1,499 per seat/month.
+
+Visual direction:
+- modern enterprise SaaS analytics interface
+- professional Product Management / Product Marketing / Strategy aesthetic
+- dark navy header, clean white workspace, restrained teal/blue accents, subtle amber/red risk signals
+- realistic charts and tables, high information density but excellent hierarchy
+- crisp typography, polished executive dashboard, no decorative clutter
+- full dashboard visible, 16:9 landscape, no cropped panels
+
+Top KPI cards:
+- TAM ₹7.20B
+- 90-Day Revenue ₹0.80M Base
+- Base CAC ₹1,796
+- Base Conversion 5.5%
+- Launch Readiness 84.7 / 100
+- Launch ROI 150.4%
+
+Main visual sections:
+1. TAM–SAM–SOM market sizing visualization
+2. customer segment attractiveness chart for SMB, Mid-Market, Enterprise, Agency/Services, Startup
+3. competitor benchmark table for Notion, Asana, Slack, ClickUp
+4. pricing comparison with FlowPilot AI at ₹1,499
+5. acquisition channel chart covering Google Ads, LinkedIn, Webinars, Partnerships, Email, SEO/Content
+6. GTM funnel: Awareness → Interest → Lead → Qualified Lead → Demo/Trial → Conversion → Activation → Retention
+7. base/best/worst revenue forecast
+8. launch readiness scorecard for Product, Engineering, Sales, Marketing, Customer Support, Legal/Compliance, Operations
+9. GTM risk matrix with probability, impact, mitigation
+10. 30–60–90 day roadmap
+11. Product Manager recommendation panel:
+   “Prioritize Mid-Market. Lead with AI-assisted execution. Focus launch spend on Search, LinkedIn, Webinars and Partnerships. Hold aggressive scale until Sales and Legal/Compliance readiness is closed.”
+
+Include slicers for Geography, Customer Segment, Marketing Channel, Launch Phase and Status.
+
+Make charts look data-authentic rather than generic. The dashboard should look like a real strategy platform that could be shown in a GitHub README, LinkedIn portfolio, resume project showcase or Product Management interview.
